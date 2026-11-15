@@ -323,6 +323,57 @@
   .breadcrumbs a:hover { color:#38bdf8; }
   .breadcrumbs .crumb-current { color:#f8fafc; }
   .breadcrumbs .crumb-sep { margin:0 4px; }
+   /* ---- SEO hero (home), listing hero, About block ---- */
+  .home-hero { max-width:1200px; margin:24px auto 0; padding:0 20px; }
+  .home-hero-inner {
+    border:1px solid #1e293b; border-radius:16px; padding:34px 30px 26px;
+    background:
+      radial-gradient(900px 260px at 85% -20%, rgba(56,189,248,.18), transparent 60%),
+      linear-gradient(180deg, #111c33, #0f172a);
+  }
+  .hero-eyebrow {
+    display:inline-block; font-size:.72rem; letter-spacing:.12em; text-transform:uppercase;
+    color:#38bdf8; background:rgba(56,189,248,.1); border:1px solid rgba(56,189,248,.25);
+    padding:4px 10px; border-radius:10px; line-height:1.4;
+  }
+  .home-hero h1 { font-size:clamp(1.6rem, 4.2vw, 2.5rem); line-height:1.15; margin:14px 0 10px; }
+  .home-hero .hero-intro { max-width:720px; color:#cbd5e1; line-height:1.6; margin-top:0; }
+  .home-hero .search-box { max-width:100%; }
+  .home-hero .search-box input { min-width:0; flex:1; }
+  .hero-stats { list-style:none; display:flex; flex-wrap:wrap; gap:10px; margin:22px 0 0; padding:0; }
+  .hero-stats li {
+    background:#0f172a; border:1px solid #1e293b; border-radius:10px; padding:8px 14px;
+    font-size:.85rem; color:#94a3b8;
+  }
+  .hero-stats strong { color:#f8fafc; font-size:1.05rem; margin-right:4px; }
+  .hero-chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+  .hero-chips a, .cat-hero-related a {
+    font-size:.82rem; text-decoration:none; color:#cbd5e1; background:#1e293b;
+    padding:6px 12px; border-radius:999px; transition:background .15s, color .15s;
+  }
+  .hero-chips a:hover, .cat-hero-related a:hover { background:#38bdf8; color:#0f172a; }
+
+  .cat-hero {
+    margin:0 0 14px; padding:20px 22px; border:1px solid #1e293b; border-radius:14px;
+    background:radial-gradient(600px 160px at 100% -30%, rgba(56,189,248,.14), transparent 60%), #111c33;
+  }
+  .cat-hero h1 { font-size:clamp(1.4rem, 3.4vw, 1.9rem); line-height:1.2; margin:0 0 8px; }
+  .cat-hero-intro { color:#cbd5e1; line-height:1.6; max-width:760px; margin:0; }
+  .cat-hero-related { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:14px 0 0; }
+  .cat-hero-related span { font-size:.8rem; color:#94a3b8; margin-right:2px; }
+
+  .seo-about { max-width:1200px; margin:44px auto 10px; padding:0 20px; }
+  .seo-about-inner { border-top:1px solid #1e293b; padding-top:28px; display:grid; grid-template-columns:1.2fr 1fr; gap:36px; }
+  .seo-about h2 { color:#38bdf8; font-size:1.3rem; margin-bottom:10px; }
+  .seo-about p { color:#94a3b8; line-height:1.7; margin-bottom:12px; }
+  .seo-about-links a { color:#cbd5e1; text-decoration:none; }
+  .seo-about-links a:hover { color:#38bdf8; }
+  .seo-faq h3 { font-size:.98rem; color:#f8fafc; margin:0 0 4px; }
+  .seo-faq p { margin-bottom:16px; }
+  @media (max-width:800px) {
+    .seo-about-inner { grid-template-columns:1fr; gap:10px; }
+    .home-hero-inner { padding:24px 18px 20px; }
+  }
 </style>
 <!-- Paste analytics / meta tags / site verification / fonts here -->
    <link rel="icon" type="image/png" href="/assets/logo.png">
@@ -413,10 +464,40 @@
 </script>
 
 
-<div style="max-width:800px;margin:50px auto;padding:0 20px;line-height:1.8;color:#dbeafe;">
-  <h1 style="font-size:2rem;margin-bottom:20px;color:#f8fafc;">About</h1>
-  <p>This is a placeholder About page. Replace output/about/index.html with your real content, or edit templates/static.html.erb to change every static page's layout at once.</p>
-</div>
+<section class="seo-about" aria-labelledby="about-heading">
+  <div class="seo-about-inner">
+    <div>
+      <h2 id="about-heading">About Ada Movies</h2>
+      
+      <p>Ada Movies (AdaMovies) is a library of movies and TV series organised by category, so finding something to watch takes a few clicks. Every title has its own page with a synopsis, rating, quality and format details, plus a player and a download button.</p>
+      
+      <p>New additions appear first in every category, and the search box finds a title by name from any page. Browse 457 movies and 1691 TV series, or pick a category below to see what&#39;s new on Ada Movies.</p>
+      
+      <p class="seo-about-links">
+        <a href="/browse/">All movies</a>
+        &middot; <a href="/series/">All TV series</a>
+        &middot; <a href="/categories/">All categories</a>
+         &middot; <a href="/categories/tv-series/">tv-series</a> &middot; <a href="/categories/drama/">Drama</a> &middot; <a href="/categories/kdrama/">kdrama</a> &middot; <a href="/categories/comedy/">Comedy</a> &middot; <a href="/categories/crime/">Crime</a>
+      </p>
+    </div>
+    <div class="seo-faq">
+      
+      <h3>What is Ada Movies?</h3>
+      <p>Ada Movies (AdaMovies) is a website for browsing, streaming and downloading movies and TV series, organised by category with a search box on every page.</p>
+      
+      <h3>How do I find a title on Ada Movies?</h3>
+      <p>Use the search box on the homepage or the Search page, or open a category such as tv-series, Drama and kdrama to browse its titles, newest first.</p>
+      
+      <h3>How do I download from Ada Movies?</h3>
+      <p>Open the title you want, choose the download button on its page, wait for the short countdown, and the file download starts.</p>
+      
+      <h3>How often is Ada Movies updated?</h3>
+      <p>New titles are added regularly. The newest additions are listed first on the homepage and in each category.</p>
+      
+    </div>
+  </div>
+</section>
+
 
 
   
