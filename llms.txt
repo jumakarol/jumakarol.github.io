@@ -2,7 +2,7 @@
 
 > Watch and download the latest movies
 
-A streaming catalog with 443 movies and 1919 series across 48 categories, organized by category.
+A streaming catalog with 457 movies and 1691 series across 47 categories, organized by category.
 
 ## Site sections
 
@@ -15,85 +15,85 @@ A streaming catalog with 443 movies and 1919 series across 48 categories, organi
 
 ## Categories
 
-- [Action](https://adamovies.xyz/categories/action/): 341 titles
+- [Action](https://adamovies.xyz/categories/action/): 310 titles
 - [Adult](https://adamovies.xyz/categories/adult/): 91 titles
-- [Adventure](https://adamovies.xyz/categories/adventure/): 244 titles
-- [Animation](https://adamovies.xyz/categories/animation/): 135 titles
+- [Adventure](https://adamovies.xyz/categories/adventure/): 208 titles
+- [Animation](https://adamovies.xyz/categories/animation/): 112 titles
 - [anime](https://adamovies.xyz/categories/anime/): 1 title
 - [biography](https://adamovies.xyz/categories/biography/): 1 title
 - [bl](https://adamovies.xyz/categories/bl/): 2 titles
-- [cdrama](https://adamovies.xyz/categories/cdrama/): 7 titles
+- [cdrama](https://adamovies.xyz/categories/cdrama/): 6 titles
 - [coemdy](https://adamovies.xyz/categories/coemdy/): 1 title
-- [comdey](https://adamovies.xyz/categories/comdey/): 9 titles
-- [Comedy](https://adamovies.xyz/categories/comedy/): 442 titles
+- [comdey](https://adamovies.xyz/categories/comdey/): 7 titles
+- [Comedy](https://adamovies.xyz/categories/comedy/): 397 titles
 - [comedy drama](https://adamovies.xyz/categories/comedy-drama/): 1 title
-- [Crime](https://adamovies.xyz/categories/crime/): 346 titles
-- [Documentary](https://adamovies.xyz/categories/documentary/): 37 titles
-- [Drama](https://adamovies.xyz/categories/drama/): 1082 titles
-- [Family](https://adamovies.xyz/categories/family/): 63 titles
-- [fanatsy](https://adamovies.xyz/categories/fanatsy/): 8 titles
-- [Fantasy](https://adamovies.xyz/categories/fantasy/): 249 titles
+- [Crime](https://adamovies.xyz/categories/crime/): 316 titles
+- [Documentary](https://adamovies.xyz/categories/documentary/): 34 titles
+- [Drama](https://adamovies.xyz/categories/drama/): 971 titles
+- [Family](https://adamovies.xyz/categories/family/): 61 titles
+- [fanatsy](https://adamovies.xyz/categories/fanatsy/): 7 titles
+- [Fantasy](https://adamovies.xyz/categories/fantasy/): 213 titles
 - [fi](https://adamovies.xyz/categories/fi/): 2 titles
-- [History](https://adamovies.xyz/categories/history/): 18 titles
-- [Horror](https://adamovies.xyz/categories/horror/): 88 titles
+- [History](https://adamovies.xyz/categories/history/): 19 titles
+- [Horror](https://adamovies.xyz/categories/horror/): 89 titles
 - [jdrama](https://adamovies.xyz/categories/jdrama/): 9 titles
-- [kdrama](https://adamovies.xyz/categories/kdrama/): 864 titles
+- [kdrama](https://adamovies.xyz/categories/kdrama/): 824 titles
 - [kids](https://adamovies.xyz/categories/kids/): 9 titles
 - [movie](https://adamovies.xyz/categories/movie/): 1 title
 - [Music](https://adamovies.xyz/categories/music/): 4 titles
 - [mysterr](https://adamovies.xyz/categories/mysterr/): 4 titles
-- [Mystery](https://adamovies.xyz/categories/mystery/): 219 titles
-- [polictics](https://adamovies.xyz/categories/polictics/): 1 title
-- [politics](https://adamovies.xyz/categories/politics/): 12 titles
-- [reality](https://adamovies.xyz/categories/reality/): 46 titles
-- [Romance](https://adamovies.xyz/categories/romance/): 84 titles
+- [Mystery](https://adamovies.xyz/categories/mystery/): 191 titles
+- [politics](https://adamovies.xyz/categories/politics/): 13 titles
+- [reality](https://adamovies.xyz/categories/reality/): 45 titles
+- [Romance](https://adamovies.xyz/categories/romance/): 82 titles
 - [sci](https://adamovies.xyz/categories/sci/): 2 titles
-- [Sci-Fi](https://adamovies.xyz/categories/sci-fi/): 257 titles
-- [sci-fi & fantasy](https://adamovies.xyz/categories/sci-fi-fantasy/): 5 titles
+- [Sci-Fi](https://adamovies.xyz/categories/sci-fi/): 217 titles
+- [sci-fi & fantasy](https://adamovies.xyz/categories/sci-fi-fantasy/): 3 titles
 - [soap](https://adamovies.xyz/categories/soap/): 2 titles
-- [sport](https://adamovies.xyz/categories/sport/): 4 titles
+- [sport](https://adamovies.xyz/categories/sport/): 2 titles
 - [sports](https://adamovies.xyz/categories/sports/): 1 title
 - [tdrama](https://adamovies.xyz/categories/tdrama/): 3 titles
-- [Thriller](https://adamovies.xyz/categories/thriller/): 154 titles
+- [Thriller](https://adamovies.xyz/categories/thriller/): 155 titles
 - [tv](https://adamovies.xyz/categories/tv/): 1 title
 - [TV Movie](https://adamovies.xyz/categories/tv-movie/): 3 titles
 - [tv romance](https://adamovies.xyz/categories/tv-romance/): 1 title
-- [tv-series](https://adamovies.xyz/categories/tv-series/): 1264 titles
+- [tv-series](https://adamovies.xyz/categories/tv-series/): 1077 titles
 - [variety](https://adamovies.xyz/categories/variety/): 1 title
 - [variety-show](https://adamovies.xyz/categories/variety-show/): 22 titles
-- [War](https://adamovies.xyz/categories/war/): 36 titles
-- [Western](https://adamovies.xyz/categories/western/): 12 titles
+- [War](https://adamovies.xyz/categories/war/): 33 titles
+- [Western](https://adamovies.xyz/categories/western/): 11 titles
 
 ## Movies (sample)
 
+- [The Beast (2026)](https://adamovies.xyz/movies/the-beast-2026/): Action, Thriller
+- [Brawlers (2026)](https://adamovies.xyz/movies/brawlers-2026/): Action, Adventure, Comedy
+- [Attack of the Killer Tomatoes: Organic Intelligence (2026)](https://adamovies.xyz/movies/attack-of-the-killer-tomatoes-organic-intelligence-2026/): Comedy, Horror, Sci-Fi
+- [The Train (2026)](https://adamovies.xyz/movies/the-train-2026/): Action
+- [Never Surrender (2026)](https://adamovies.xyz/movies/never-surrender-2026/): Action, Crime, Thriller
+- [The Samurai and the Prisoner (2026)](https://adamovies.xyz/movies/the-samurai-and-the-prisoner-2026/): Drama, History, Mystery
+- [Feed (2026)](https://adamovies.xyz/movies/feed-2026/): Horror
+- [Jailer 2 (2026)](https://adamovies.xyz/movies/jailer-2-2026/): Action, Comedy, Drama
+- [Atonement (2026)](https://adamovies.xyz/movies/atonement-2026/): War, Drama
+- [The Ultimate Duo (2026)](https://adamovies.xyz/movies/the-ultimate-duo-2026/): Comedy, Crime, Action
+- [MILF (2026)](https://adamovies.xyz/movies/milf-2026/): Drama
+- [Angel and the Badman (2026)](https://adamovies.xyz/movies/angel-and-the-badman-2026/): Western, Action, Adventure, Romance
+- [Overacting (2026)](https://adamovies.xyz/movies/overacting-2026/): Action, Adventure, Comedy
+- [The Odyssey (2026)](https://adamovies.xyz/movies/the-odyssey-2026/): Adventure, Action, Fantasy
 - [Kong Tao (2026)](https://adamovies.xyz/movies/kong-tao-2026/): Adventure, Thriller
 - [Heart of the Beast (2026)](https://adamovies.xyz/movies/heart-of-the-beast-2026/): Adventure, Thriller
 - [April X (2026)](https://adamovies.xyz/movies/april-x-2026/): Action, Thriller, Sci-Fi, Drama
 - [Bloodstained Ivory (2025)](https://adamovies.xyz/movies/bloodstained-ivory-2025/): Drama, Thriller
 - [Model Citizen (2026)](https://adamovies.xyz/movies/model-citizen-2026/): Crime, Sci-Fi, Thriller
 - [Your Mother Your Mother Your Mother (2026)](https://adamovies.xyz/movies/your-mother-your-mother-your-mother-2026/): Action, Crime, Drama, Thriller
-- [R.L. Stine’s Pumpkinhead 2 (2026)](https://adamovies.xyz/movies/r-l-stine-s-pumpkinhead-2-2026/): Fantasy, Horror
-- [Resident Evil (2026)](https://adamovies.xyz/movies/resident-evil-2026/): Horror, Sci-Fi, Adventure
-- [Beware Boiúna (2026)](https://adamovies.xyz/movies/beware-boi-na-2026/): Horror, Thriller
-- [Collision Course (2026)](https://adamovies.xyz/movies/collision-course-2026/): Drama, Action, Crime
-- [Apocalypse Z: New World (2026)](https://adamovies.xyz/movies/apocalypse-z-new-world-2026/): Action, Thriller, Horror
-- [Desperada (2026)](https://adamovies.xyz/movies/desperada-2026/): Drama
-- [The Mentor (2026)](https://adamovies.xyz/movies/the-mentor-2026/): Drama
-- [Sense and Sensibility (2026)](https://adamovies.xyz/movies/sense-and-sensibility-2026/): Drama, Romance
-- [Verity (2026)](https://adamovies.xyz/movies/verity-2026/): Mystery, Thriller, Drama
-- [Concessions (2026)](https://adamovies.xyz/movies/concessions-2026/): Comedy, Drama
-- [Forgotten Island (2026)](https://adamovies.xyz/movies/forgotten-island-2026/): Animation, Adventure, Fantasy, Comedy, Family
-- [Drive – The Pretenders (2026)](https://adamovies.xyz/movies/drive-the-pretenders-2026/): Romance, Thriller
-- [Ever After (2026)](https://adamovies.xyz/movies/ever-after-2026/): Horror, Fantasy
-- [Hanging by a Wire (2026)](https://adamovies.xyz/movies/hanging-by-a-wire-2026/): Documentary, Thriller
 
-(443 movies total — see Sitemap or All Movies above for the complete list.)
+(457 movies total — see Sitemap or All Movies above for the complete list.)
 
 ## Series (sample)
 
-- [Still Up S01 ( )](https://adamovies.xyz/series/still-up-s01/): comedy, tv-series
-- [Black Dove S02 ( )](https://adamovies.xyz/series/black-dove-s02/): action, adventure, crime, mystery, tv-series
-- [MobLand S02 ( )](https://adamovies.xyz/series/mobland-s02/): crime, drama, tv-series
+- [Sword & Silence S01 ( )](https://adamovies.xyz/series/sword-silence-s01/): action, adventure, politics, war, kdrama
+- [Ted Lasso S01 & S02 ( )](https://adamovies.xyz/series/ted-lasso-s01-s02/): comedy, drama, kdrama
+- [Black Dove S02 ( )](https://adamovies.xyz/series/black-dove-s02/): action, adventure, crime, mystery, kdrama
+- [MobLand S02 ( )](https://adamovies.xyz/series/mobland-s02/): crime, drama, kdrama
 - [Doctor X: Mafia in White S01 ( )](https://adamovies.xyz/series/doctor-x-mafia-in-white-s01/): crime, drama, mystery, kdrama
 - [Make Me Tingle S01 ( )](https://adamovies.xyz/series/make-me-tingle-s01/): comedy, drama, kdrama
 - [He is Psychometric ( )](https://adamovies.xyz/series/he-is-psychometric/): kdrama
@@ -110,6 +110,5 @@ A streaming catalog with 443 movies and 1919 series across 48 categories, organi
 - [Love on the Menu S01 ( )](https://adamovies.xyz/series/love-on-the-menu-s01/): drama, family, kdrama
 - [Big Mood S02 ( )](https://adamovies.xyz/series/big-mood-s02/): comedy, drama, tv-series
 - [Heart Stain S01 ( )](https://adamovies.xyz/series/heart-stain-s01/): drama, kdrama
-- [Love Phobia S01 ( )](https://adamovies.xyz/series/love-phobia-s01/): comedy, fantasy, sci-fi, kdrama
 
-(1919 series total — see Sitemap or All Series above for the complete list.)
+(1691 series total — see Sitemap or All Series above for the complete list.)
