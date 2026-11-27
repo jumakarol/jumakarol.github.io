@@ -2,7 +2,7 @@
 
 > Watch and download the latest movies
 
-A streaming catalog with 457 movies and 1691 series across 47 categories, organized by category.
+A streaming catalog with 467 movies and 1691 series across 47 categories, organized by category.
 
 ## Site sections
 
@@ -15,56 +15,66 @@ A streaming catalog with 457 movies and 1691 series across 47 categories, organi
 
 ## Categories
 
-- [Action](https://adamovies.xyz/categories/action/): 310 titles
+- [Action](https://adamovies.xyz/categories/action/): 314 titles
 - [Adult](https://adamovies.xyz/categories/adult/): 91 titles
-- [Adventure](https://adamovies.xyz/categories/adventure/): 208 titles
-- [Animation](https://adamovies.xyz/categories/animation/): 112 titles
+- [Adventure](https://adamovies.xyz/categories/adventure/): 209 titles
+- [Animation](https://adamovies.xyz/categories/animation/): 113 titles
 - [anime](https://adamovies.xyz/categories/anime/): 1 title
 - [biography](https://adamovies.xyz/categories/biography/): 1 title
 - [bl](https://adamovies.xyz/categories/bl/): 2 titles
 - [cdrama](https://adamovies.xyz/categories/cdrama/): 6 titles
 - [coemdy](https://adamovies.xyz/categories/coemdy/): 1 title
 - [comdey](https://adamovies.xyz/categories/comdey/): 7 titles
-- [Comedy](https://adamovies.xyz/categories/comedy/): 397 titles
+- [Comedy](https://adamovies.xyz/categories/comedy/): 399 titles
 - [comedy drama](https://adamovies.xyz/categories/comedy-drama/): 1 title
-- [Crime](https://adamovies.xyz/categories/crime/): 316 titles
+- [Crime](https://adamovies.xyz/categories/crime/): 317 titles
 - [Documentary](https://adamovies.xyz/categories/documentary/): 34 titles
-- [Drama](https://adamovies.xyz/categories/drama/): 971 titles
-- [Family](https://adamovies.xyz/categories/family/): 61 titles
+- [Drama](https://adamovies.xyz/categories/drama/): 972 titles
+- [Family](https://adamovies.xyz/categories/family/): 62 titles
 - [fanatsy](https://adamovies.xyz/categories/fanatsy/): 7 titles
-- [Fantasy](https://adamovies.xyz/categories/fantasy/): 213 titles
+- [Fantasy](https://adamovies.xyz/categories/fantasy/): 215 titles
 - [fi](https://adamovies.xyz/categories/fi/): 2 titles
-- [History](https://adamovies.xyz/categories/history/): 19 titles
-- [Horror](https://adamovies.xyz/categories/horror/): 89 titles
+- [History](https://adamovies.xyz/categories/history/): 20 titles
+- [Horror](https://adamovies.xyz/categories/horror/): 93 titles
 - [jdrama](https://adamovies.xyz/categories/jdrama/): 9 titles
 - [kdrama](https://adamovies.xyz/categories/kdrama/): 824 titles
 - [kids](https://adamovies.xyz/categories/kids/): 9 titles
 - [movie](https://adamovies.xyz/categories/movie/): 1 title
 - [Music](https://adamovies.xyz/categories/music/): 4 titles
 - [mysterr](https://adamovies.xyz/categories/mysterr/): 4 titles
-- [Mystery](https://adamovies.xyz/categories/mystery/): 191 titles
+- [Mystery](https://adamovies.xyz/categories/mystery/): 192 titles
 - [politics](https://adamovies.xyz/categories/politics/): 13 titles
 - [reality](https://adamovies.xyz/categories/reality/): 45 titles
-- [Romance](https://adamovies.xyz/categories/romance/): 82 titles
+- [Romance](https://adamovies.xyz/categories/romance/): 83 titles
 - [sci](https://adamovies.xyz/categories/sci/): 2 titles
-- [Sci-Fi](https://adamovies.xyz/categories/sci-fi/): 217 titles
+- [Sci-Fi](https://adamovies.xyz/categories/sci-fi/): 218 titles
 - [sci-fi & fantasy](https://adamovies.xyz/categories/sci-fi-fantasy/): 3 titles
 - [soap](https://adamovies.xyz/categories/soap/): 2 titles
 - [sport](https://adamovies.xyz/categories/sport/): 2 titles
 - [sports](https://adamovies.xyz/categories/sports/): 1 title
 - [tdrama](https://adamovies.xyz/categories/tdrama/): 3 titles
-- [Thriller](https://adamovies.xyz/categories/thriller/): 155 titles
+- [Thriller](https://adamovies.xyz/categories/thriller/): 162 titles
 - [tv](https://adamovies.xyz/categories/tv/): 1 title
 - [TV Movie](https://adamovies.xyz/categories/tv-movie/): 3 titles
 - [tv romance](https://adamovies.xyz/categories/tv-romance/): 1 title
 - [tv-series](https://adamovies.xyz/categories/tv-series/): 1077 titles
 - [variety](https://adamovies.xyz/categories/variety/): 1 title
 - [variety-show](https://adamovies.xyz/categories/variety-show/): 22 titles
-- [War](https://adamovies.xyz/categories/war/): 33 titles
+- [War](https://adamovies.xyz/categories/war/): 34 titles
 - [Western](https://adamovies.xyz/categories/western/): 11 titles
 
 ## Movies (sample)
 
+- [Breeder (2026)](https://adamovies.xyz/movies/breeder-2026/): Horror, Thriller
+- [The Mosquito Bowl (2026)](https://adamovies.xyz/movies/the-mosquito-bowl-2026/): War, History, Drama
+- [Wicker (2026)](https://adamovies.xyz/movies/wicker-2026/): Romance, Fantasy, Comedy
+- [The Eyes (2026)](https://adamovies.xyz/movies/the-eyes-2026/): Thriller, Horror
+- [#Cult (2026)](https://adamovies.xyz/movies/cult-2026/): Horror, Action, Thriller
+- [Mayookha (2026)](https://adamovies.xyz/movies/mayookha-2026/): Thriller
+- [The Last Temptation of Becky (2026)](https://adamovies.xyz/movies/the-last-temptation-of-becky-2026/): Action, Horror, Thriller
+- [Best Pancakes in the County (2026)](https://adamovies.xyz/movies/best-pancakes-in-the-county-2026/): Action, Thriller, Crime
+- [Assassin Within (2026)](https://adamovies.xyz/movies/assassin-within-2026/): Thriller, Sci-Fi, Mystery, Action
+- [Steps (2026)](https://adamovies.xyz/movies/steps-2026/): Animation, Fantasy, Comedy, Family, Adventure
 - [The Beast (2026)](https://adamovies.xyz/movies/the-beast-2026/): Action, Thriller
 - [Brawlers (2026)](https://adamovies.xyz/movies/brawlers-2026/): Action, Adventure, Comedy
 - [Attack of the Killer Tomatoes: Organic Intelligence (2026)](https://adamovies.xyz/movies/attack-of-the-killer-tomatoes-organic-intelligence-2026/): Comedy, Horror, Sci-Fi
@@ -75,18 +85,8 @@ A streaming catalog with 457 movies and 1691 series across 47 categories, organi
 - [Jailer 2 (2026)](https://adamovies.xyz/movies/jailer-2-2026/): Action, Comedy, Drama
 - [Atonement (2026)](https://adamovies.xyz/movies/atonement-2026/): War, Drama
 - [The Ultimate Duo (2026)](https://adamovies.xyz/movies/the-ultimate-duo-2026/): Comedy, Crime, Action
-- [MILF (2026)](https://adamovies.xyz/movies/milf-2026/): Drama
-- [Angel and the Badman (2026)](https://adamovies.xyz/movies/angel-and-the-badman-2026/): Western, Action, Adventure, Romance
-- [Overacting (2026)](https://adamovies.xyz/movies/overacting-2026/): Action, Adventure, Comedy
-- [The Odyssey (2026)](https://adamovies.xyz/movies/the-odyssey-2026/): Adventure, Action, Fantasy
-- [Kong Tao (2026)](https://adamovies.xyz/movies/kong-tao-2026/): Adventure, Thriller
-- [Heart of the Beast (2026)](https://adamovies.xyz/movies/heart-of-the-beast-2026/): Adventure, Thriller
-- [April X (2026)](https://adamovies.xyz/movies/april-x-2026/): Action, Thriller, Sci-Fi, Drama
-- [Bloodstained Ivory (2025)](https://adamovies.xyz/movies/bloodstained-ivory-2025/): Drama, Thriller
-- [Model Citizen (2026)](https://adamovies.xyz/movies/model-citizen-2026/): Crime, Sci-Fi, Thriller
-- [Your Mother Your Mother Your Mother (2026)](https://adamovies.xyz/movies/your-mother-your-mother-your-mother-2026/): Action, Crime, Drama, Thriller
 
-(457 movies total — see Sitemap or All Movies above for the complete list.)
+(467 movies total — see Sitemap or All Movies above for the complete list.)
 
 ## Series (sample)
 
